@@ -15,11 +15,8 @@ Il aimerait annoncer la naissance d’une communauté OpenFisca en Tunisie.
 
 Système socio-fiscal tunisien
 -----------------------------
-
  - [[IRPP]]
-
- - [[Cotisations sociales]]
-
+ - [[Cotisations sociales]]
  - [[SMIG-SMAG]]
 
 
