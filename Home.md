@@ -59,11 +59,13 @@ https://github.com/openfisca/openfisca-tunisia/blob/master/openfisca_tunisia/par
    - Semaine de 40h : http://www.social.gov.tn/fileadmin/user1/doc/pdftravail/evosmig40FR.pdf
    - Semaine de 48h : http://www.social.gov.tn/fileadmin/user1/doc/pdftravail/evosmig48FR.pdf
 
-- Valeurs du SMIG entre le 1er mai 2011 et le 30 juin 2012 ([décret n°2011-679 du 9 juin 2011] (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CTX_15144-13-whtSQWovET/RechercheTexte/SYNC_979110157))
-
-  Article premier - Le salaire minimum interprofessionnel garanti dans les secteurs non agricoles est fixé, pour les   travailleurs des deux sexes âgés de 18 ans au moins, à 
-  - 286,000 dinars et à 246,306 dinars par mois et 
-  - 1375 millimes et 1421 millimes l'heure, respectivement pour les régimes de travail de 48 heures et de 40 heures par semaine.
+- Valeurs du SMIG entre le 1er mai 2011 et le 30 juin 2012 ([décret n°2011-679 du 9 juin 2011, Art. 1er] (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CTX_15144-13-whtSQWovET/RechercheTexte/SYNC_979110157))
+    1. Pour les salariés payés au mois :
+        - régime de 48 heures par semaine : 286,000 dinars,
+        - régime de 40 heures par semaine : 246,306 dinars.
+    2. - Pour les salariés payés à l'heure:
+        - régime de 48 heures par semaine : 1375 millimes,
+        - régime de 40 heures par semaine : 1421 millimes. 
 
 - Valeurs du SMIG entre le 1er juillet 2012 et le 30 avril 2014 
  ([Décret n° 2012-1981 du 20 septembre 2012, fixant le salaire minimum interprofessionnel garanti dans les secteurs non agricoles régis par le code du travail](http://www.faconsulting.tn/wp-content/uploads/pdf/Decret2012_1981.pdf))
@@ -80,10 +82,10 @@ https://github.com/openfisca/openfisca-tunisia/blob/master/openfisca_tunisia/par
 
 - Valeurs du SMIG depuis le 1er mai 2015 ([Décret gouvernemental n° 2015-1762 du 9 novembre 2015, fixant le salaire minimum interprofessionnel garanti dans les secteurs non agricoles régis par le code du travail](http://www.cnudst.rnrt.tn/jortsrc/2015/2015f/jo0912015.pdf (p 2710)))
   Article premier - Le montant du salaire minimum interprofessionnel garanti pour les travailleurs des deux sexes âgés  de 18 ans au moins est fixé comme suit :
-    - 1. Pour les salariés payés au mois :
+    1. Pour les salariés payés au mois :
         - régime de 48 heures par semaine : 338 dinars,
         - régime de 40 heures par semaine : 289,639 dinars.
-    - 2. - Pour les salariés payés à l'heure:
+    2. - Pour les salariés payés à l'heure:
         - régime de 48 heures par semaine : 1625 millimes,
         - régime de 40 heures par semaine : 1671 millimes. 
 
