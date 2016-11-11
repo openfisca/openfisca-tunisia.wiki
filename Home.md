@@ -38,6 +38,9 @@ Tranches de revenu imposable (en Dinars Tunisiens) et leurs taux ([source] (http
 - 20.000,001 - 50.000 D : 30 %
 - Plus de 50.000 D:  35 %
 
+[Code de l'IRPP](http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CTX_7568-54-jyRFgBbQDm/PageModificationsCodes/SYNC_976786563)
+
+
 #### PROJET LOI DE FINANCES 2017
 
 Tranches de revenu imposable (en Dinars Tunisiens) et leurs taux ([source](http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=1119&catid=9&lang=fr))
@@ -46,12 +49,32 @@ Tranches de revenu imposable (en Dinars Tunisiens) et leurs taux ([source](http:
  - 25000,001 - 50000 D : 30 %
  - Plus de 50000 D : 35 %
 
+#### Autres PLFS
+PLF 2017 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=1119&catid=9&lang=fr
+LFI (loi de finances initiale) 2016 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=1055&catid=9&lang=fr
+PLF 2016 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=975&catid=9&lang=fr
+LFI 2015 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=844&catid=9&lang=fr
+LFI 2014 - 
+LFI 2013 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=775&catid=9&lang=fr
+LFI 2012 - http://www.finances.gov.tn/index.php?option=com_jdownloads&Itemid=721&view=finish&cid=774&catid=9&lang=fr
+
+
 ### Cotisations sociales
 
 ### SMIG-SMAG
 
 
 https://github.com/openfisca/openfisca-tunisia/blob/master/openfisca_tunisia/param/param.xml#L2
+
+Sur le SMIG et le SMAG :
+     - http://www.social.gov.tn/index.php?id=48&L=0
+     - http://www.paie-tunisie.com/369/fr/smig-et-smag.aspx
+- http://www.legislation.tn/sites/default/files/news/tf2015017643.pdf
+- SMIG 1990-2010 (régime 40h) : http://www.social.gov.tn/fileadmin/user1/doc/pdftravail/evosmig40FR.pdf
+- SMIG 1990-2010 (régime 48h) : http://www.social.gov.tn/fileadmin/user1/doc/pdftravail/evosmig48FR.pdf
+- SMAG 1990-2010 : http://www.social.gov.tn/fileadmin/user1/doc/pdftravail/evosmagFR.pdf
+- http://www.jurisitetunisie.com/tunisie/index/SMIG.htm
+
 
 #### SMIG
 
