@@ -8,10 +8,7 @@ Il s'agit d'un projet de logiciel libre et open source réalisé à l'origine po
 OGP Summit
 ----------
 
-À un mois du sommet de l'Open Government Partnership de Paris (http://www.opengovpartnership.org/events/ogp-global-summit-2016-paris), la mission Etalab (service du Premier ministre français, https://www.etalab.gouv.fr) a souhaité mettre en avant la dimension internationale de ce projet. 
-
-Il aimerait annoncer la naissance d’une communauté OpenFisca en Tunisie. 
-
+À un mois du [sommet de l'Open Government Partnership de Paris](http://www.opengovpartnership.org/events/ogp-global-summit-2016-paris), [la mission Etalab (service du Premier ministre français)](https://www.etalab.gouv.fr) a souhaité mettre en avant la dimension internationale de ce projet. Elle aimerait annoncer la naissance d’une communauté OpenFisca en Tunisie.
 
 Système socio-fiscal tunisien
 -----------------------------
