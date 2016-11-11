@@ -1,10 +1,16 @@
-OpenFisca est un moteur ouvert de micro-simulation du système socio-fiscal français. Il permet entre autres de calculer un grand nombre de prestations sociales et d'impôts payés par les ménages, et de simuler l'impact de réformes sur leur budget. Il s'agit d'un outil à usages multiples. Il peut être employé à des fins pédagogique pour aider les citoyens à mieux comprendre le système socio-fiscal. Il est également utilisé pour simuler sur données réelles les impacts des politiques publiques. Il s'agit d'un projet de logiciel libre et open source réalisé à l'origine pour étudier le système socio-fiscal français. Cependant, dès le départ, il a été prévu que le logiciel puisse intégrer des modèles étrangers, et plus particulièrement le modèle socio-fiscal tunisien.
+OpenFisca est un moteur ouvert de micro-simulation du système socio-fiscal français. Il permet entre autres de calculer un grand nombre de prestations sociales et d'impôts payés par les ménages, et de simuler l'impact de réformes sur leur budget. 
+
+Il s'agit d'un outil à usages multiples. Il peut être employé à des fins pédagogique pour aider les citoyens à mieux comprendre le système socio-fiscal. Il est également utilisé pour simuler sur données réelles les impacts des politiques publiques. 
+
+Il s'agit d'un projet de logiciel libre et open source réalisé à l'origine pour étudier le système socio-fiscal français. Cependant, dès le départ, il a été prévu que le logiciel puisse intégrer des modèles étrangers, et plus particulièrement le modèle socio-fiscal tunisien.
 
 
 OGP Summit
 ----------
 
-À un mois du sommet de l'Open Government Partnership de Paris (http://www.opengovpartnership.org/events/ogp-global-summit-2016-paris), la mission Etalab (service du Premier ministre français, https://www.etalab.gouv.fr) a souhaité mettre en avant la dimension internationale de ce projet. Il aimerait annoncer la naissance d’une communauté OpenFisca en Tunisie. 
+À un mois du sommet de l'Open Government Partnership de Paris (http://www.opengovpartnership.org/events/ogp-global-summit-2016-paris), la mission Etalab (service du Premier ministre français, https://www.etalab.gouv.fr) a souhaité mettre en avant la dimension internationale de ce projet. 
+
+Il aimerait annoncer la naissance d’une communauté OpenFisca en Tunisie. 
 
 
 Système socio-fiscal tunisien
@@ -18,13 +24,13 @@ L'impôt sur le revenu des personnes physiques est fixé à partir des dispositi
 
 L'IRPP tunisien, comme le français, est calculé à partir d'un barème (fonction affine par morceau). Par exemple, sur le site du ministère des finances, on trouve le barème suivant, valable entre le 1er janvier 1990 et le 31 décembre 2016.
 
-Tranches de revenu imposable (en Dinars)    TAUX %
-0 - 1.500 D...............................................         0
-1.500,001 - 5.000 D....................................       15
-5.000,001 - 10.000 D..................................        20
-10.000,001 - 20.000 D.................................       25
-20.000,001 - 50.000 D.................................       30
-Plus de 50.000 D........................................       35
+Tranches de revenu imposable (en Dinars) et leurs taux en %
+- 0 - 1.500 D : 0
+- 1.500,001 - 5.000 D : 15
+- 5.000,001 - 10.000 D : 20
+- 10.000,001 - 20.000 D : 25
+- 20.000,001 - 50.000 D : 30
+- Plus de 50.000 D:  35
 
 Source : http://www.finances.gov.tn/index.php?option=com_content&view=article&id=75&Itemid=258&lang=fr
 
