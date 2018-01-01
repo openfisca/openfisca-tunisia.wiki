@@ -1,14 +1,18 @@
-Rappels sur l'IRPP et son mode de calcul
+# Rappels sur l'Impôt sur le revenu des personnes physiques et son mode de calcul
 
-L'impôt sur le revenu des personnes physiques est fixé à partir des dispositions du code de l'impôt sur le revenu des personnes physiques, qui est actualisé dans les lois de finances (initiales et complémentaires) adoptées chaque année par l'ARP.
+L'impôt sur le revenu des personnes physiques (IRPP) est fixé à partir des dispositions du code de l'impôt sur le revenu des personnes physiques, qui est actualisé dans les lois de finances (initiales et complémentaires) adoptées chaque année par l'ARP.
+
+# Abattements
 
 Le revenu imposable est calculé en prenant le revenu net imposable et en déduisant de ce montant un abattement forfaitaire pour frais professionnels, dont la part varie selon le type de revenus.
 Cet abattement est de :
  - 10% pour les traitements et salaires; 
  - 25% pour les pensions et rentes viagères, ce taux est porté à 80% pour les pensions et rentes viagères provenant de l’étranger et transférées en Tunisie ;
- - 30% pour les revenus fonciers et les bénéfices des professions non commerciales en absence de comptabilité.
+ - 20% pour les revenus fonciers et les bénéfices des professions non commerciales en absence de comptabilité. Cet abattement était de 30% jusqu'en 2015 inclus.
 
-L'IRPP tunisien, comme le français, est calculé à partir d'un barème en taux marginal (l'impôt payé est une fonction affine par morceau du revenu imposable). Par exemple, sur le site du ministère des finances, on trouve le barème suivant en vigueur au le 31 décembre 2016 
+# Barème
+
+L'IRPP est en Tunisie, comme en France d'ailleurs, calculé à partir d'un barème en taux marginal (l'impôt payé est une fonction affine par morceau du revenu imposable). Par exemple, sur le site du ministère des finances, on trouve le barème suivant en vigueur au le 31 décembre 2016 
 
 Tranches de revenu imposable (en Dinars Tunisiens) et leurs taux ([source](http://www.finances.gov.tn/index.php?option=com_content&view=article&id=75&Itemid=258&lang=fr))
 
@@ -29,6 +33,9 @@ Barème valable entre le 1er janvier 1990 et le 31 décembre 2016.
 
 [Code de l'IRPP](http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CTX_7568-54-jyRFgBbQDm/PageModificationsCodes/SYNC_976786563)
 
+# Exonération
+
+De 2014 à 2016 inclus, les personnes ne disposant pas d'autres revenus que des salaires ou des pensions sont exonérées du paiement de l'impôt si leurs revenus net (après abattement et déduction famille) sont inférieures en annuel à 5000 DT (voir la note commune précisant son application (https://github.com/openfisca/openfisca-tunisia/blob/master/openfisca_tunisia/doc/Note%20commune%20n14-2014%20relative%20%C3%A0%20l_application%20de%20l_exon%C3%A9ration%20d_impot%20sur%20les%20revenus%20inf%C3%A9rieurs%20%C3%A0%205000%20DT%20%20par%20annc14_2014.pdf))
 
 #### PROJET LOI DE FINANCES 2017 (TODO Obsolète ?)
 
