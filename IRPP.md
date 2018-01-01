@@ -1,4 +1,4 @@
-# Rappels sur l'Impôt sur le revenu des personnes physiques et son mode de calcul
+# Rappels sur l'Impôt sur le revenu des personnes physiques et son mode de calcul
 
 L'impôt sur le revenu des personnes physiques (IRPP) est fixé à partir des dispositions du code de l'impôt sur le revenu des personnes physiques, qui est actualisé dans les lois de finances (initiales et complémentaires) adoptées chaque année par l'ARP.
 
