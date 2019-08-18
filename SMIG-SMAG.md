@@ -1,4 +1,4 @@
-# Références utiles concernant le SMIG et le SMAG :
+# Références utiles concernant le SMIG et le SMAG :
 
 - http://www.social.gov.tn/index.php?id=48&L=0
 - http://www.paie-tunisie.com/369/fr/smig-et-smag.aspx
